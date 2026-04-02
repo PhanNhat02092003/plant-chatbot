@@ -1,0 +1,18 @@
+# Ignore environment files with secrets
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment folders
+venv/
+.venv/
+
+.claude
+CLAUDE.md
+
+hf_cache/
+temp_uploads/
+.cache
+app/hf_cache/
